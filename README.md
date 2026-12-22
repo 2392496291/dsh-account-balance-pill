@@ -121,7 +121,7 @@ The real-host checks are recorded in [docs/verification.md](docs/verification.md
 - **No statutory-holiday calendar.** Peak/off-peak follows the Beijing weekday/time rule and the weekend cutover in `lib/cost.js`.
 - **API-key balance only.** This is not the OAuth account-login balance used by some other plugins. The displayed balance is the key's balance; the session estimate is not deducted from it by this plugin.
 - **Current session only.** Cost is shown only for the live session selected in the composer; closed sessions are not scanned for the pill.
-- **No npm package.** The package name is shared with unrelated account-balance plugins on npm; this repository is the install channel and the existing local working name is kept. See [Credits & naming](#credits--naming).
+- **No npm package.** The package name is shared with unrelated account-balance plugins on npm; this repository is the install channel and the existing local working name is kept.
 
 ## Changelog
 
@@ -148,11 +148,3 @@ The real-host checks are recorded in [docs/verification.md](docs/verification.md
 ## License
 
 [MIT](LICENSE).
-
-The session-cost fold and generated third-party pricing snapshot are adapted from [azkbzxf/dsh-account-balance-pill](https://github.com/azkbzxf/dsh-account-balance-pill) under its MIT license; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The repository presentation is inspired by the structure of [Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background).
-
-## Credits & naming
-
-This is an independent plugin. It is **not** the npm package or GitHub repository of the same name by cheny5100 or azkbzxf. The balance half here uses the DeepSeek API-key credential and the click-through to the API platform; the cost fold is adapted from azkbzxf's MIT implementation with attribution and changes (token totals include unpriced routes; authenticated `/api` routes).
-
-Because other npm packages use `dsh-account-balance-pill`, this project is **not published to npm**. If it is later published, the package and repository should be renamed first.

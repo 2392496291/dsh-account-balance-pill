@@ -147,11 +147,3 @@ npm test
 ## 许可
 
 [MIT](LICENSE)。
-
-本会话费用折叠和生成的第三方价目快照改编自 [azkbzxf/dsh-account-balance-pill](https://github.com/azkbzxf/dsh-account-balance-pill)（MIT）；详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。仓库展示结构参考了 [Tkingxiao/dsh-any-background](https://github.com/Tkingxiao/dsh-any-background)。
-
-## 致谢与命名
-
-这是一个独立插件，**不是** cheny5100 或 azkbzxf 的同名 npm 包 / GitHub 仓库。这边余额使用 DeepSeek API Key 凭据并支持点击跳转 API 平台；费用折叠改编自 azkbzxf 的 MIT 实现并做了改动（未定价 token 计入总数；使用认证的 `/api` 路由）。
-
-由于 npm 上存在同名包，本项目**不发布到 npm**。如果以后要发布，建议先重命名包和仓库。
