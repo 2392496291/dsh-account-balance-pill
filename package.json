@@ -1,0 +1,66 @@
+{
+  "name": "dsh-account-balance-pill",
+  "version": "0.3.1",
+  "private": true,
+  "description": "Show the clickable DeepSeek API balance and the current session's estimated cost in the DSH composer statistics dock.",
+  "license": "MIT",
+  "author": "2392496291",
+  "homepage": "https://github.com/2392496291/dsh-account-balance-pill#readme",
+  "bugs": {
+    "url": "https://github.com/2392496291/dsh-account-balance-pill/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2392496291/dsh-account-balance-pill.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "dsh-plugin",
+    "deepseek",
+    "balance",
+    "token-cost",
+    "usage"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cost": "./lib/cost.js",
+    "./pricing": "./lib/pricing-catalog.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "lib/cost.js",
+    "lib/pricing-catalog.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js && node --check lib/cost.js && node --check lib/pricing-catalog.js",
+    "test": "node --test test/plugin.test.mjs && node scripts/validate.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.6-alpha.1"
+  }
+}
